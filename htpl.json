@@ -1,0 +1,6 @@
+{
+  "description": "Assertion helpers for HTPL test files.",
+  "main": "gadget.htpl",
+  "name": "test-utils",
+  "version": "0.1.0"
+}
