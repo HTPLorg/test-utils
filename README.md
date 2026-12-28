@@ -2,13 +2,13 @@
 
 Assertion helpers for HTPL test files.
 
-Official HTPL gadget. Version 0.1.0.
+Official HTPL gadget. Version 0.1.1.
 
 ## Install
 
 ```sh
 htpl pm install test-utils
-htpl pm install test-utils@0.1.0
+htpl pm install test-utils@0.1.1
 ```
 
 ## Usage
@@ -30,7 +30,7 @@ htpl pm install test-utils@0.1.0
 
 ## Notes from the source
 
-test-utils — assertion helpers for HTPL test files
+test-utils - assertion helpers for HTPL test files
       (HTPL v1.0 Phase 12). Self-contained: builtins only, no <import>.
 
       Every helper is built on the real assert builtins, so a failure
@@ -52,7 +52,7 @@ test-utils — assertion helpers for HTPL test files
           Known runtime divergence, normalised here: type(true) is
           "boolean" in the TS runtime and "bool" in the Rust runtime,
           so expected "bool" accepts BOTH spellings. (Pass "bool",
-          never "boolean" — "boolean" only matches in TS.)
+          never "boolean" - "boolean" only matches in TS.)
       - assert_gt(a, b)
           Fails unless a > b.
       - assert_lt(a, b)
@@ -69,15 +69,15 @@ test-utils — assertion helpers for HTPL test files
 
       SNIPPET RULE (assert_err, read first): assert_err evaluates its
       code in a FRESH interpreter with no access to the caller's
-      variables or functions — a snippet that uses a helper must
+      variables or functions - a snippet that uses a helper must
       re-import this gadget inside the snippet string, e.g.
-      assert_err_contains('<htpl><import src="../registry/test-utils/0.1.0/gadget.htpl" />...',
+      assert_err_contains('<htpl><import src="../registry/test-utils/0.1.1/gadget.htpl" />...',
       '...'). The import path resolves relative to the MAIN program's
       directory, exactly like a top-level import.
 
       OWNERSHIP (SPEC §16): string/array/object arguments passed to
       these helpers are MOVED into the helper (user-function arguments
-      move). Pass literals, or a fresh value — and do not use the
+      move). Pass literals, or a fresh value - and do not use the
       variable afterwards. Note the TS runtime cannot parse &x as a
       call argument at all (it only honours a bare &x as a whole
       <var>/<assign>/<return> value), so there is no borrow spelling
@@ -85,4 +85,4 @@ test-utils — assertion helpers for HTPL test files
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).
