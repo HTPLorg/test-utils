@@ -31,7 +31,7 @@ htpl pm install test-utils@0.1.1
 ## Notes from the source
 
 test-utils - assertion helpers for HTPL test files
-      (HTPL v1.0 Phase 12). Self-contained: builtins only, no <import>.
+      Self-contained: builtins only, no <import>.
 
       Every helper is built on the real assert builtins, so a failure
       aborts the test file exactly the way a builtin assert does: the
@@ -59,7 +59,7 @@ test-utils - assertion helpers for HTPL test files
           Fails unless a < b.
       - assert_matches(s, pattern)
           Fails unless regex_match(s, pattern) is true. pattern uses
-          the common regex subset both runtimes share (SPEC §17.2):
+          the common regex subset both HTPL runtimes share:
           no lookaround, no backreferences.
       - assert_err_contains(code, substring)
           Fails unless evaluating code (an HTPL source string) raises
@@ -75,7 +75,7 @@ test-utils - assertion helpers for HTPL test files
       '...'). The import path resolves relative to the MAIN program's
       directory, exactly like a top-level import.
 
-      OWNERSHIP (SPEC §16): string/array/object arguments passed to
+      OWNERSHIP: string/array/object arguments passed to
       these helpers are MOVED into the helper (user-function arguments
       move). Pass literals, or a fresh value - and do not use the
       variable afterwards. Note the TS runtime cannot parse &x as a
